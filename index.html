@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ReplyRoute: WhatsApp and SMS broadcast economics + reply triage for D2C brands (fictional concept)</title>
+<meta name="description" content="Fictional startup concept: find the profit-maximising WhatsApp/SMS broadcast cadence per segment and triage every reply (buy intent, questions, order issues, complaints, STOP) to the right owner.">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Is ReplyRoute a real product?","acceptedAnswer":{"@type":"Answer","text":"No. ReplyRoute is a fictional startup concept and portfolio project. The demo runs in your browser on synthetic data."}},
+{"@type":"Question","name":"Are the message costs real platform prices?","acceptedAnswer":{"@type":"Answer","text":"No. Cost per message is an illustrative, editable input. Check your messaging provider's current rate card and enter your own numbers."}},
+{"@type":"Question","name":"Does it understand Hinglish replies?","acceptedAnswer":{"@type":"Answer","text":"The rule-based classifier includes common Hinglish phrases such as 'band karo', 'kitne ka' and 'order kab'. An optional in-browser zero-shot model can help with replies the rules miss."}}
+]}
+</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="./">Reply<span>Route</span></a>
+  <nav><a href="#problem">Problem</a><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="demo.html" class="btn small" data-cta="nav_demo">Open the demo</a></nav>
+</div></header>
+
+<main>
+<div class="wrap hero">
+  <p class="notice">Fictional startup concept and portfolio project. The demo uses synthetic data; there is no real company, customer or pricing behind it.</p>
+  <p class="eyebrow">For D2C brands in India and Australia</p>
+  <h1>Send fewer broadcasts.<br>Earn more from every reply.</h1>
+  <p class="lead">ReplyRoute shows the profit-maximising WhatsApp and SMS send cadence for each segment, before opt-outs and blocks drag your quality rating down, then routes every reply (buy intent, product questions, order issues, complaints, STOP) to the right owner with an SLA.</p>
+  <p><a class="btn" href="demo.html" data-cta="hero_demo">Try the live demo</a> <a class="btn ghost" href="#waitlist" data-cta="hero_waitlist">Join the waitlist</a></p>
+</div>
+
+<section id="problem"><div class="wrap">
+  <h2>The broadcast trap</h2>
+  <div class="grid g3">
+    <div class="card"><h3>Over-sending feels like growth</h3><p class="muted">Each extra broadcast brings some orders, so teams keep adding sends. The cost shows up later as opt-outs, blocks and a shrinking list.</p></div>
+    <div class="card"><h3>Blocks hurt every campaign</h3><p class="muted">When recipients block or report a sender, messaging platforms can lower its quality rating and limit how much it can send. One tired segment can hold back your best ones.</p></div>
+    <div class="card"><h3>Replies pile up</h3><p class="muted">"Kitne ka hai?", "order kab aayega?", "band karo". Buyers, angry customers and STOP requests all land in one inbox, and the hot leads go cold while someone scrolls.</p></div>
+  </div>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <h2>How it works</h2>
+  <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))">
+    <div class="card"><h3>1. Broadcast economics lab</h3><p class="muted">For each segment, simulate 12 weeks at different cadences: revenue per message, your cost per message, opt-out and block rate, and list decay. You get a <b>Push / Hold / Throttle / Pause</b> verdict and the cadence that maximises profit without burning more than 15% of the list.</p></div>
+    <div class="card"><h3>2. Reply triage and routing</h3><p class="muted">Every inbound reply is classified into buy intent, product question, order/delivery issue, complaint, opt-out or other, including Hinglish. Each intent gets an owner, an SLA and a suggested next action. STOP is always handled by rules, never left to a model's guess.</p></div>
+    <div class="card"><h3>3. Optional in-browser AI</h3><p class="muted">Turn on a small Hugging Face zero-shot model that runs in the browser (transformers.js) to catch replies the rules miss. No API keys, and replies never leave the device.</p></div>
+    <div class="card"><h3>4. Readouts your team will use</h3><p class="muted">Export triaged replies as CSV for your helpdesk and a Markdown readout for the weekly CRM review, in INR or AUD.</p></div>
+  </div>
+</div></section>
+
+<section id="who"><div class="wrap">
+  <h2>Who it's for</h2>
+  <div class="grid g3">
+    <div class="card"><h3>D2C CRM and retention leads</h3><p class="muted">You own WhatsApp and SMS revenue and need to defend cadence decisions with numbers rather than gut feel.</p></div>
+    <div class="card"><h3>Founders of ₹5–100 Cr / A$1–20M brands</h3><p class="muted">Broadcasts are a big revenue channel, but nobody has time to model list health or read every reply.</p></div>
+    <div class="card"><h3>CX and chat-commerce teams</h3><p class="muted">You want buy-intent replies answered in minutes and complaints taken offline before they become reviews.</p></div>
+  </div>
+</div></section>
+
+<section id="pricing"><div class="wrap">
+  <div class="toolbar" style="justify-content:space-between"><h2 style="margin:0">Pricing (concept)</h2>
+    <div class="toggle" role="group" aria-label="Currency"><button type="button" data-cur="INR" aria-pressed="true">INR</button><button type="button" data-cur="AUD" aria-pressed="false">AUD</button></div></div>
+  <p class="muted">Illustrative concept pricing per month, excluding GST. Message costs from your messaging provider are separate and are not set by ReplyRoute.</p>
+  <div class="grid g3" id="plans"></div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <h2>FAQ</h2>
+  <details><summary>Is ReplyRoute a real product?</summary><p class="muted">No. It is a fictional startup concept and portfolio project. The demo runs in your browser on synthetic data for a fictional brand.</p></details>
+  <details><summary>Are the message costs real platform prices?</summary><p class="muted">No. Cost per message is an illustrative, editable input. Check your provider's current rate card and enter your own numbers.</p></details>
+  <details><summary>Does it understand Hinglish replies?</summary><p class="muted">Yes, for common phrases. The rules include "band karo", "mat bhejo", "kitne ka", "chahiye", "order kab" and "abhi tak nahi aaya". The optional model helps with the rest.</p></details>
+  <details><summary>Why are opt-outs handled by rules?</summary><p class="muted">Honouring STOP is a compliance and trust requirement. A deterministic rule is auditable; a model's guess is not. The model can add opt-outs the rules miss but can never remove one.</p></details>
+  <details><summary>Where does my data go?</summary><p class="muted">In this demo, nowhere. Everything, including the optional AI model, runs in your browser. The waitlist form saves only to your own browser's storage.</p></details>
+</div></section>
+
+<section id="waitlist"><div class="wrap">
+  <h2>Join the waitlist</h2>
+  <p class="muted">Demo form: it validates in the browser and saves to localStorage only. Nothing is sent.</p>
+  <form id="waitlist-form" class="card" novalidate>
+    <div class="row">
+      <div><label for="wl-name">Name</label><input id="wl-name" name="name" autocomplete="name"><div class="err" id="err-name"></div></div>
+      <div><label for="wl-email">Work email</label><input id="wl-email" name="email" type="email" autocomplete="email"><div class="err" id="err-email"></div></div>
+      <div><label for="wl-company">Brand</label><input id="wl-company" name="company" autocomplete="organization"><div class="err" id="err-company"></div></div>
+      <div><label for="wl-country">Market</label><select id="wl-country" name="country"><option value="">Choose…</option><option value="IN">India</option><option value="AU">Australia</option><option value="OTHER">Other</option></select><div class="err" id="err-country"></div></div>
+      <div><label for="wl-list">Opted-in list size</label><select id="wl-list" name="listSize"><option value="">Choose…</option><option>&lt;10k</option><option>10k-50k</option><option>50k-150k</option><option>150k+</option></select><div class="err" id="err-listSize"></div></div>
+      <div><label for="wl-plan">Interested plan</label><select id="wl-plan" name="plan"><option value="starter">Starter</option><option value="growth" selected>Growth</option><option value="scale">Scale</option></select></div>
+    </div>
+    <p><label style="display:flex;gap:8px;align-items:center;color:var(--ink)"><input type="checkbox" id="wl-consent" name="consent" style="width:auto"> I agree to be contacted about the ReplyRoute waitlist.</label><span class="err" id="err-consent"></span></p>
+    <button class="btn" type="submit">Join waitlist</button> <span id="wl-status" role="status" class="ok"></span>
+  </form>
+</div></section>
+</main>
+
+<footer><div class="wrap">ReplyRoute is a fictional startup concept built as a portfolio project by Yash Sarkar. Synthetic data only; not affiliated with any messaging platform. · <a href="demo.html">Demo</a> · <a href="https://github.com/yashsarkar1806-creator/replyroute-whatsapp-broadcast-lab">Source on GitHub</a> · Add <code>?debug=1</code> to see analytics events.</div></footer>
+<script type="module" src="src/landing.js"></script>
+</body>
+</html>

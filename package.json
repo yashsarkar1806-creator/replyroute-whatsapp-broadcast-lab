@@ -1,0 +1,15 @@
+{
+  "name": "replyroute-whatsapp-broadcast-lab",
+  "version": "1.0.0",
+  "description": "Fictional startup concept + demo: WhatsApp/SMS broadcast cadence economics and Hinglish-aware reply triage for Indian and Australian D2C brands.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Yash Sarkar",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "start": "python3 -m http.server 8080"
+  },
+  "devDependencies": {
+    "jsdom": "^26.1.0"
+  }
+}

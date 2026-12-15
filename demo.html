@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ReplyRoute demo: broadcast economics lab + reply triage (synthetic data)</title>
+<meta name="description" content="Interactive demo: per-segment WhatsApp/SMS cadence economics with Push/Hold/Throttle/Pause verdicts, and Hinglish-aware reply triage with routing and SLAs.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="./">Reply<span>Route</span> <small class="muted">demo</small></a>
+  <div class="toolbar" style="margin:0">
+    <div class="toggle" role="group" aria-label="Currency"><button type="button" data-cur="INR" aria-pressed="true">INR</button><button type="button" data-cur="AUD" aria-pressed="false">AUD</button></div>
+    <label for="fx" style="margin:0">₹ per A$ <input id="fx" type="number" min="1" step="0.5" value="55" style="width:80px"></label>
+  </div>
+</div></header>
+<main class="wrap">
+  <p class="notice" style="margin-top:20px"><b>Synthetic demo data</b> for a fictional brand, Haldi Hollow. Cost per message and the ₹/A$ rate are <b>illustrative, editable inputs</b>, not real platform prices. Replace them with your own numbers.</p>
+  <div class="tabs" role="tablist">
+    <button role="tab" aria-selected="true" data-tab="lab">1 · Broadcast economics lab</button>
+    <button role="tab" aria-selected="false" data-tab="triage">2 · Reply triage</button>
+    <button role="tab" aria-selected="false" data-tab="readout">3 · Readout</button>
+  </div>
+
+  <section id="tab-lab" class="tabpanel" style="border:0;padding-top:0">
+    <div class="kpis" id="lab-kpis"></div>
+    <h2 style="margin-top:24px">Segments and assumptions</h2>
+    <p class="muted">Rates are per message at 1 send/week. <b>Fatigue</b> controls how fast conversion per message falls as you send more often; <b>churn sensitivity</b> controls how fast opt-outs and blocks rise. Money is in the selected currency.</p>
+    <div class="tablewrap seg-inputs"><table id="seg-table"></table></div>
+    <div class="toolbar"><button class="btn small ghost" id="add-seg">+ Add segment</button><button class="btn small ghost" id="reset-demo">Reset synthetic demo</button></div>
+    <h2>Verdicts (12-week simulation)</h2>
+    <div class="tablewrap"><table id="verdict-table"></table></div>
+    <div class="grid g2" style="margin-top:16px">
+      <div class="card chart"><h3>12-week profit by cadence</h3><p class="muted" style="font-size:.85rem">Dots mark the best cadence within the list-health guardrail.</p><div id="chart-cadence"></div></div>
+      <div class="card chart"><h3>List size over 12 weeks</h3><label for="decay-seg">Segment</label><select id="decay-seg"></select><div id="chart-decay"></div></div>
+    </div>
+  </section>
+
+  <section id="tab-triage" class="tabpanel hidden" style="border:0;padding-top:0">
+    <div class="grid g2">
+      <div class="card">
+        <h3>Try a reply</h3>
+        <label for="try-text">Paste a customer reply (English or Hinglish)</label>
+        <textarea id="try-text" placeholder="e.g. kitne ka hai ye serum? link bhejo"></textarea>
+        <div class="toolbar"><button class="btn small" id="try-btn">Classify</button></div>
+        <div id="try-out" aria-live="polite"></div>
+      </div>
+      <div class="card">
+        <h3>Optional: in-browser AI (zero-shot)</h3>
+        <p class="muted" style="font-size:.9rem">Loads <a href="https://huggingface.co/Xenova/mobilebert-uncased-mnli" target="_blank" rel="noopener">Xenova/mobilebert-uncased-mnli</a> (about 27 MB, quantized ONNX) through <a href="https://huggingface.co/docs/transformers.js" target="_blank" rel="noopener">transformers.js</a>. Runs on your device, with no API key. The model only steps in when the rules say "other" or have low confidence, and it can add opt-outs but never remove one.</p>
+        <div class="toolbar"><button class="btn small ghost" id="ai-btn">Load model and re-triage</button><span id="ai-status" class="muted" role="status"></span></div>
+      </div>
+    </div>
+    <div class="kpis" id="triage-kpis" style="margin-top:16px"></div>
+    <div class="toolbar">
+      <label for="csv-file" class="btn small ghost" style="margin:0;color:var(--ink)">Import replies CSV</label><input id="csv-file" type="file" accept=".csv,text/csv" class="hidden">
+      <button class="btn small ghost" id="csv-template">Download CSV template</button>
+      <button class="btn small" id="csv-export">Export triaged CSV</button>
+      <button class="btn small ghost" id="load-demo-replies">Load synthetic replies</button>
+      <label for="intent-filter" style="margin:0">Filter <select id="intent-filter" style="width:auto"><option value="">All intents</option></select></label>
+    </div>
+    <div id="csv-msg" class="muted" role="status"></div>
+    <div class="tablewrap"><table id="reply-table"></table></div>
+  </section>
+
+  <section id="tab-readout" class="tabpanel hidden" style="border:0;padding-top:0">
+    <div class="toolbar"><button class="btn small" id="md-download">Download Markdown</button><button class="btn small ghost" id="md-copy">Copy</button><span id="md-status" class="ok" role="status"></span></div>
+    <pre id="md-out" class="card" style="white-space:pre-wrap;font-size:.82rem;overflow:auto"></pre>
+  </section>
+</main>
+<footer><div class="wrap">ReplyRoute is a fictional startup concept and portfolio project by Yash Sarkar. Synthetic data only. Add <code>?debug=1</code> to see GA4-style dataLayer events. <a href="./">Back to landing page</a></div></footer>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>

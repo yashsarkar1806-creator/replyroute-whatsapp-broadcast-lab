@@ -1,0 +1,39 @@
+id,received_at,segment,message
+R001,2026-12-14T03:30:00.000Z,One-time buyers (last 90 days),STOP
+R002,2026-12-14T03:47:00.000Z,Lapsed buyers (180+ days),Band karo ye messages roz roz
+R003,2026-12-14T04:04:00.000Z,VIP repeat buyers,Kitne ka hai the saffron night cream? Link bhejo
+R004,2026-12-14T04:21:00.000Z,Skin-quiz leads (no purchase yet),Is the vitamin C serum suitable for sensitive skin?
+R005,2026-12-14T04:38:00.000Z,One-time buyers (last 90 days),Order kab aayega? Order no 48213 placed 6 days ago
+R006,2026-12-14T04:55:00.000Z,Lapsed buyers (180+ days),"Worst product, got a rash after 2 days. Very disappointed"
+R007,2026-12-14T05:12:00.000Z,Festive-sale subscribers,Is the 30% off code valid on the gift box? I want to buy 2
+R008,2026-12-14T05:29:00.000Z,VIP repeat buyers,Thank you!
+R009,2026-12-14T05:46:00.000Z,One-time buyers (last 90 days),Please remove me from this list
+R010,2026-12-14T06:03:00.000Z,Skin-quiz leads (no purchase yet),Kaise use karna hai ubtan mask? Daily ya weekly?
+R011,2026-12-14T06:20:00.000Z,Festive-sale subscribers,"Mujhe kumkumadi oil chahiye, COD available?"
+R012,2026-12-14T06:37:00.000Z,One-time buyers (last 90 days),"Received wrong item, I ordered the 50ml but got 15ml"
+R013,2026-12-14T06:54:00.000Z,Lapsed buyers (180+ days),"Msg mat karo please, spam lag raha hai"
+R014,2026-12-14T07:11:00.000Z,VIP repeat buyers,Does the sunscreen contain parabens?
+R015,2026-12-14T07:28:00.000Z,Skin-quiz leads (no purchase yet),How much for the starter kit?
+R016,2026-12-14T07:45:00.000Z,One-time buyers (last 90 days),"Abhi tak nahi aaya parcel, tracking bhi update nahi ho raha"
+R017,2026-12-14T08:02:00.000Z,Festive-sale subscribers,"ghatiya packaging, bottle leaked and customer care was rude"
+R018,2026-12-14T08:19:00.000Z,Lapsed buyers (180+ days),unsubscribe
+R019,2026-12-14T08:36:00.000Z,VIP repeat buyers,"Add the lip balm to my order please, interested in the combo too"
+R020,2026-12-14T08:53:00.000Z,Skin-quiz leads (no purchase yet),"Which one is better for oily skin, gel or cream?"
+R021,2026-12-14T09:10:00.000Z,One-time buyers (last 90 days),"Need a refund, the jar arrived damaged"
+R022,2026-12-14T09:27:00.000Z,Festive-sale subscribers,ok
+R023,2026-12-14T09:44:00.000Z,Lapsed buyers (180+ days),Don't message me again
+R024,2026-12-14T10:01:00.000Z,VIP repeat buyers,"Le lungi 2 face wash, kitna hai total with shipping?"
+R025,2026-12-14T10:18:00.000Z,Skin-quiz leads (no purchase yet),Shelf life kitni hai is serum ki?
+R026,2026-12-14T10:35:00.000Z,One-time buyers (last 90 days),Where is my order? It has been delayed twice
+R027,2026-12-14T10:52:00.000Z,Festive-sale subscribers,"Fake discount, price was increased before the sale. Cheated"
+R028,2026-12-14T11:09:00.000Z,Skin-quiz leads (no purchase yet),Send the catalogue please
+R029,2026-12-14T11:26:00.000Z,Lapsed buyers (180+ days),Who is this?
+R030,2026-12-14T11:43:00.000Z,VIP repeat buyers,Kya ye cruelty free hai?
+R031,2026-12-14T12:00:00.000Z,One-time buyers (last 90 days),"mat bhejo yaar itne msgs, din me 2 baar"
+R032,2026-12-14T12:17:00.000Z,Festive-sale subscribers,Is the gift box in stock? Want to order one for Diwali gifting
+R033,2026-12-14T12:34:00.000Z,Skin-quiz leads (no purchase yet),Good morning
+R034,2026-12-14T12:51:00.000Z,Lapsed buyers (180+ days),"Paisa barbaad, koi result nahi mila"
+R035,2026-12-14T13:08:00.000Z,VIP repeat buyers,Difference between the night cream and the night gel?
+R036,2026-12-14T13:25:00.000Z,One-time buyers (last 90 days),Courier says delivered but I never received it
+R037,2026-12-14T13:42:00.000Z,Festive-sale subscribers,stop.
+R038,2026-12-14T13:59:00.000Z,Skin-quiz leads (no purchase yet),"interested, how much for 3 months supply?"
